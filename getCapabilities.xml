@@ -197,7 +197,7 @@
 				<Title>sistema_aquifero_acu</Title>
 				<Abstract>GH:sistema_aquifero_acu ABSTRACT</Abstract>
 				<KeywordList>
-					<Keyword>group:shp:::disabledownload:notListing::maxZoom:7</Keyword>
+					<Keyword>group:shp:::disabledownload:notListing::maxZoom:10</Keyword>
 				</KeywordList>
 				<SRS>EPSG:4326</SRS>
 				<LatLonBoundingBox minx="-38.2363125530818" miny="-5.93466707862274" maxx="-35.479358478910626" maxy="-4.799368176100414"></LatLonBoundingBox>
@@ -217,7 +217,7 @@
 				<Title>hidrogeologia</Title>
 				<Abstract>GH:hidrogeologia ABSTRACT</Abstract>
 				<KeywordList>
-					<Keyword>group:shp:::disabledownload:notListing::maxZoom:7</Keyword>
+					<Keyword>group:shp:::disabledownload:notListing::maxZoom:10</Keyword>
 				</KeywordList>
 				<SRS>EPSG:4326</SRS>
 				<LatLonBoundingBox minx="-77.42206648452317" miny="-33.752523363079526" maxx="-28.58132802273988" maxy="5.302717937707889"></LatLonBoundingBox>
